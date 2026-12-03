@@ -1,0 +1,30 @@
+{
+    "name": "Soaring Symbols",
+    "identifier": "org.soaringsymbols.sketch",
+    "description": "Search airlines and alliances and insert their Soaring Symbols logos, icons and tails as vector layers.",
+    "author": "Anh Thang Bui",
+    "homepage": "https://soaringsymbols.org",
+    "icon": "icon.png",
+    "compatibleVersion": "97",
+    "bundleVersion": 1,
+    "appcast": "https://github.com/soaring-symbols/sketch/releases/latest/download/appcast.json",
+    "commands": [
+        {
+            "name": "Open Soaring Symbols",
+            "identifier": "open",
+            "shortcut": "ctrl alt cmd a",
+            "script": "main.js",
+            "handlers": {
+                "run": "onRun",
+                "actions": {
+                    "Shutdown": "onShutdown"
+                }
+            }
+        }
+    ],
+    "menu": {
+        "title": "Soaring Symbols",
+        "isRoot": true,
+        "items": ["open"]
+    }
+}
