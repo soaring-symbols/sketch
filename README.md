@@ -14,11 +14,17 @@ Install it from its [GitHub release](#install), then open it from **Plugins → 
 
 ## Install
 
-The plugin is in beta. It needs Sketch 97 or newer, on macOS.
+It needs Sketch 97 or newer, on macOS. The plugin is waiting to be listed in the [Sketch plugin directory](https://www.sketch.com/extensions/plugins/) ([sketchplugins/plugin-directory#1473](https://github.com/sketchplugins/plugin-directory/pull/1473)), which only lists it: it installs from its GitHub release either way.
 
 1. Download [`soaring-symbols.sketchplugin.zip`](https://github.com/soaring-symbols/sketch/releases/latest/download/soaring-symbols.sketchplugin.zip) from the [latest release](https://github.com/soaring-symbols/sketch/releases/latest).
 2. Unzip it, if your browser hasn't already, and double-click `soaring-symbols.sketchplugin`. Sketch installs it.
-3. Open it from **Plugins → Soaring Symbols → Open Soaring Symbols** (⌃⌥⌘A).
+3. If Sketch doesn't install it, copy it in yourself: in Finder, choose **Go → Go to Folder** (⇧⌘G), paste this folder and move `soaring-symbols.sketchplugin` into it. Restart Sketch if **Plugins** doesn't list it yet.
+
+    ```text
+    ~/Library/Application Support/com.bohemiancoding.sketch3/Plugins
+    ```
+
+4. Open it from **Plugins → Soaring Symbols → Open Soaring Symbols** (⌃⌥⌘A).
 
 Sketch checks for new versions and offers them in **Settings → Plugins**, so later releases need no download. To remove the plugin, uninstall it there.
 

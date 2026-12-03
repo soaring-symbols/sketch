@@ -38,21 +38,23 @@ Sketch offers the update once `https://github.com/soaring-symbols/sketch/release
 
 ## The plugin directory
 
-Once, for the first release: fork [sketchplugins/plugin-directory](https://github.com/sketchplugins/plugin-directory) and open a pull request adding the plugin to `plugins.json` (never `README.md`, which is generated), as its `CONTRIBUTING.md` says:
+Once, for the first release: fork [sketchplugins/plugin-directory](https://github.com/sketchplugins/plugin-directory) and open a pull request adding the plugin to `plugins.json` (never `README.md`, which is generated), as its `CONTRIBUTING.md` says. Done for 0.6.0 in [sketchplugins/plugin-directory#1473](https://github.com/sketchplugins/plugin-directory/pull/1473), with this entry:
 
 ```json
 {
     "title": "Soaring Symbols",
-    "description": "Search 180+ airlines and alliances and insert their logos, icons and tails as vector layers.",
+    "description": "Search airlines and alliances by name or code and insert their logos, icons and tails as vector layers, with monochrome marks in any color.",
     "name": "sketch",
     "owner": "soaring-symbols",
+    "version": "0.6.0",
     "appcast": "https://github.com/soaring-symbols/sketch/releases/latest/download/appcast.json",
     "homepage": "https://github.com/soaring-symbols/sketch",
-    "author": "Anh Thang Bui"
+    "author": "Anh Thang Bui",
+    "lastUpdated": "2026-12-03 15:40:31 UTC"
 }
 ```
 
-`name` and `owner` are this repository's; `homepage` its page, as most entries link theirs. Later releases reach the directory through the appcast, with no new pull request.
+`name` and `owner` are this repository's; `homepage` its page, as most entries link theirs. The directory page shows the `owner`'s GitHub avatar beside the plugin, so the entry needs no `icon`. `version` and `lastUpdated` are the release's, its version and when GitHub published it; the description gives no airline count, which would go stale. The entry goes at the end of the file, indented as the file is. Later releases reach the directory through the appcast, with no new pull request.
 
 ## After publishing
 
