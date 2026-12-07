@@ -49,16 +49,16 @@ npm run preview
 
 This builds the plugin and serves the repository at `http://localhost:4176`. Open `http://localhost:4176/dev/host.html`, a stand-in for Sketch that loads the panel in a 360 × 560 frame, sends it the settings the plugin starts with and logs every message the UI sends, such as the mark a click would insert. Inserting needs Sketch itself.
 
-| Command             | What it does                                                       |
-| :------------------ | :----------------------------------------------------------------- |
-| `npm run build`     | Build `dist/soaring-symbols.sketchplugin` with esbuild.            |
-| `npm run watch`     | Rebuild on every change.                                           |
-| `npm run link`      | Build, then symlink the plugin into Sketch's Plugins folder.       |
-| `npm run package`   | Build, then zip the plugin for a release.                          |
-| `npm run preview`   | Build, then serve the repository to try the UI in `dev/host.html`. |
-| `npm run typecheck` | Type-check with TypeScript.                                        |
-| `npm run lint`      | ESLint and Prettier.                                               |
-| `npm test`          | Unit tests for the helpers in `src/data.ts` (Node test runner).    |
+| Command | What it does |
+| :--- | :--- |
+| `npm run build` | Build `dist/soaring-symbols.sketchplugin` with esbuild. |
+| `npm run watch` | Rebuild on every change. |
+| `npm run link` | Build, then symlink the plugin into Sketch's Plugins folder. |
+| `npm run package` | Build, then zip the plugin for a release. |
+| `npm run preview` | Build, then serve the repository to try the UI in `dev/host.html`. |
+| `npm run typecheck` | Type-check with TypeScript. |
+| `npm run lint` | ESLint and Prettier. |
+| `npm test` | Unit tests for the helpers in `src/data.ts` (Node test runner). |
 
 ## Publishing
 
