@@ -38,7 +38,7 @@ Sketch offers the update once `https://github.com/soaring-symbols/sketch/release
 
 ## The plugin directory
 
-Once, for the first release: fork [sketchplugins/plugin-directory](https://github.com/sketchplugins/plugin-directory) and open a pull request adding the plugin to `plugins.json` (never `README.md`, which is generated), as its `CONTRIBUTING.md` says. Done for 0.6.0 in [sketchplugins/plugin-directory#1473](https://github.com/sketchplugins/plugin-directory/pull/1473), with this entry:
+Once, for the first release: fork [sketchplugins/plugin-directory](https://github.com/sketchplugins/plugin-directory) and open a pull request adding the plugin to `plugins.json` (never `README.md`, which is generated), as its `CONTRIBUTING.md` says. Done in [sketchplugins/plugin-directory#1473](https://github.com/sketchplugins/plugin-directory/pull/1473), with this entry, as it was submitted:
 
 ```json
 {
@@ -54,7 +54,9 @@ Once, for the first release: fork [sketchplugins/plugin-directory](https://githu
 }
 ```
 
-`name` and `owner` are this repository's; `homepage` its page, as most entries link theirs. The directory page shows the `owner`'s GitHub avatar beside the plugin, so the entry needs no `icon`. `version` and `lastUpdated` are the release's, its version and when GitHub published it; the description gives no airline count, which would go stale. The entry goes at the end of the file, indented as the file is. Later releases reach the directory through the appcast, with no new pull request.
+`name` and `owner` are this repository's; `homepage` its page, as most entries link theirs. The directory page shows the `owner`'s GitHub avatar beside the plugin, so the entry needs no `icon`. `version` and `lastUpdated` were the first release's, its version and when GitHub published it; the description gives no airline count, which would go stale. The entry goes at the end of the file, indented as the file is.
+
+Later releases need no pull request and no change here: Sketch reads each new version from the appcast, and the directory's own workflow refreshes `lastUpdated` from this repository's last push (the reason `name` must stay the repository's). The entry's `version` keeps the first release's, as the directory never updates it; leave it.
 
 ## After publishing
 
