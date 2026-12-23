@@ -4,7 +4,7 @@ A Sketch plugin to search airlines by name, IATA or ICAO code and insert their [
 
 Install it from its [GitHub release](#install), then open it from **Plugins → Soaring Symbols → Open Soaring Symbols** (⌃⌥⌘A). The panel floats beside the canvas.
 
-- Search 180+ airlines by name, other names they go by (SWISS), IATA or ICAO code, callsign or slug, and alliances (oneworld, SkyTeam, Star Alliance) by name. Cargo airlines are marked "Cargo", and searching "cargo" lists them.
+- Search 180+ airlines by name, other names they go by (SWISS), IATA or ICAO code, callsign or slug, and alliances (oneworld, SkyTeam, Star Alliance) by name. Cargo airlines are marked "Cargo", and searching "cargo" lists them. Searching a country, a hub ("HAN"), an alliance, "low-cost" or "flag carrier" lists its airlines, and former names and codes work too.
 - Insert a mark by clicking it. With a single artboard or symbol selected, it goes inside, centered; otherwise in the middle of the canvas.
 - Pick the size of inserted marks (16 to 256 px) and the color of monochrome marks, or use the airline's primary color. Both are remembered.
 - Each mark type gets a row with its color, mono and dark-background versions in columns; the dark one is shown on a dark preview.

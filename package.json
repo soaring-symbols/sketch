@@ -32,6 +32,6 @@
   },
   "dependencies": {
     "sketch-module-web-view": "^3.5.3",
-    "soaring-symbols": "^0.6.0"
+    "soaring-symbols": "^0.6.6"
   }
 }
