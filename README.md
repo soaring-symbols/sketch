@@ -57,7 +57,7 @@ This builds the plugin and serves the repository at `http://localhost:4176`. Ope
 | `npm run package` | Build, then zip the plugin for a release. |
 | `npm run preview` | Build, then serve the repository to try the UI in `dev/host.html`. |
 | `npm run typecheck` | Type-check with TypeScript. |
-| `npm run lint` | ESLint and Prettier. |
+| `npm run lint` | ESLint and oxfmt. |
 | `npm test` | Unit tests for the helpers in `src/data.ts` (Node test runner). |
 
 ## Publishing

@@ -27,7 +27,8 @@ const openPanel = () =>
 
 const loadSettings = (): PluginSettings => {
     const saved = Settings.settingForKey(SETTINGS_KEY) as
-        Partial<PluginSettings> | undefined
+        | Partial<PluginSettings>
+        | undefined
 
     return { ...DEFAULT_SETTINGS, ...saved }
 }
