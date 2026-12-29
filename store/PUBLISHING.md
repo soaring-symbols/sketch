@@ -17,7 +17,7 @@ New airlines and fixed marks need no new version: the plugin loads them from the
 
 ## Release
 
-1. Bump the version with `npm version <version> --no-git-tag-version`, which sets it in `package.json` and `package-lock.json`; the build writes it into the manifest. It is `0.<minor>.<patch>`, the patch one up from the last release, or `0.<minor>.0` for a release that moves to a new data line (see "Versions" in `AGENTS.md`).
+1. Bump the version with `npm version <version> --no-git-tag-version`, which sets it in `package.json` and `package-lock.json`; the build writes it into the manifest. It is `<major>.<minor>.<patch>`, the patch one up from the last release, or `<major>.<minor>.0` for a release that moves to a new data line (see "Versions" in `AGENTS.md`).
 2. Build the zip:
 
     ```bash

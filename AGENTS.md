@@ -19,13 +19,13 @@ A Sketch plugin that searches the [Soaring Symbols](https://github.com/soaring-s
 
 ### Where the data comes from
 
-As in the Figma plugin: the UI loads `airlines.json`, `alliances.json` and the SVGs from the published `soaring-symbols` npm package through jsDelivr, pinned to one release line (`DATA_LINE`, `"0.<minor>"`, in `src/data.ts`), from the exact release the line points at (`RESOLVE_URL`, `setDataVersion`), and falls back to the bundled `soaring-symbols` dependency when the list can't be loaded. Unlike Figma, Sketch puts no limit on the domains the panel may load from.
+As in the Figma plugin: the UI loads `airlines.json`, `alliances.json` and the SVGs from the published `soaring-symbols` npm package through jsDelivr, pinned to one release line (`DATA_LINE`, `"1.<minor>"`, in `src/data.ts`), from the exact release the line points at (`RESOLVE_URL`, `setDataVersion`), and falls back to the bundled `soaring-symbols` dependency when the list can't be loaded. Unlike Figma, Sketch puts no limit on the domains the panel may load from.
 
-When the library releases a new minor line, update the plugin in one change: set `DATA_LINE`, move the `soaring-symbols` dependency to the line (`npm install soaring-symbols@^0.<minor>.0`), adapt the code, and release it as `0.<minor>.0`.
+When the library releases a new line (a minor or major release), update the plugin in one change: set `DATA_LINE`, move the `soaring-symbols` dependency to the line (`npm install soaring-symbols@^<major>.<minor>.0`), adapt the code, and release it as `<major>.<minor>.0`.
 
 ### Versions
 
-The plugin's version (`version` in `package.json`, which the build writes into the manifest) is `0.<minor>.<patch>`: `0.<minor>` is the release line it reads (`DATA_LINE`), and `<patch>` counts the plugin's own releases on that line, starting at `0`. Any change to the plugin, a fix, a feature or a new look, bumps the patch (`0.6.0` → `0.6.1`); moving to a new line resets it (`0.6.3` → `0.7.0`). New airlines and fixed marks need no release, as the plugin loads them from jsDelivr. The release notes say whether a release fixes or adds something, since the number doesn't. Sketch offers an update only for a higher version than the one installed, so versions only go up.
+The plugin's version (`version` in `package.json`, which the build writes into the manifest) is `<major>.<minor>.<patch>`: `<major>.<minor>` is the release line it reads (`DATA_LINE`), and `<patch>` counts the plugin's own releases on that line, starting at `0`. Any change to the plugin, a fix, a feature or a new look, bumps the patch (`1.0.0` → `1.0.1`); moving to a new line resets it (`1.0.3` → `1.1.0`). New airlines and fixed marks need no release, as the plugin loads them from jsDelivr. The release notes say whether a release fixes or adds something, since the number doesn't. Sketch offers an update only for a higher version than the one installed, so versions only go up.
 
 ## Commands
 
